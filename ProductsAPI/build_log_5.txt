@@ -1,0 +1,12 @@
+  Geri yüklenecek projeler belirleniyor...
+  C:\Users\ibrahim\Desktop\asp.net\ProductsAPI\ProductsAPI.csproj geri yüklendi (367 ms içinde).
+C:\Users\ibrahim\Desktop\asp.net\ProductsAPI\Controllers\UsersController.cs(86,50): warning CS8604: 'Claim.Claim(string type, string value)' içindeki 'value' parametresi için olası null başvuru bağımsız değişkeni. [C:\Users\ibrahim\Desktop\asp.net\ProductsAPI\ProductsAPI.csproj]
+  ProductsAPI -> C:\Users\ibrahim\Desktop\asp.net\ProductsAPI\bin\Debug\net10.0\ProductsAPI.dll
+
+Oluşturma başarılı oldu.
+
+C:\Users\ibrahim\Desktop\asp.net\ProductsAPI\Controllers\UsersController.cs(86,50): warning CS8604: 'Claim.Claim(string type, string value)' içindeki 'value' parametresi için olası null başvuru bağımsız değişkeni. [C:\Users\ibrahim\Desktop\asp.net\ProductsAPI\ProductsAPI.csproj]
+    1 Uyarı
+    0 Hata
+
+Geçen Süre 00:00:02.80

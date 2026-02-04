@@ -1,0 +1,11 @@
+  Geri yüklenecek projeler belirleniyor...
+  C:\Users\ibrahim\Desktop\asp.net\ProductsAPI\ProductsAPI.csproj geri yüklendi (306 ms içinde).
+C:\Users\ibrahim\Desktop\asp.net\ProductsAPI\Program.cs(6,25): error CS0234: 'Models' tür veya ad alanı adı 'Microsoft.OpenApi' ad alanında yok (bir derleme başvurunuz mu eksik?) [C:\Users\ibrahim\Desktop\asp.net\ProductsAPI\ProductsAPI.csproj]
+
+Oluşturma BAŞARISIZ OLDU.
+
+C:\Users\ibrahim\Desktop\asp.net\ProductsAPI\Program.cs(6,25): error CS0234: 'Models' tür veya ad alanı adı 'Microsoft.OpenApi' ad alanında yok (bir derleme başvurunuz mu eksik?) [C:\Users\ibrahim\Desktop\asp.net\ProductsAPI\ProductsAPI.csproj]
+    0 Uyarı
+    1 Hata
+
+Geçen Süre 00:00:01.29

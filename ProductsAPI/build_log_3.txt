@@ -1,0 +1,15 @@
+  Geri yüklenecek projeler belirleniyor...
+C:\Users\ibrahim\Desktop\asp.net\ProductsAPI\ProductsAPI.csproj : error NU1605: Hata Olarak Uyarı: Microsoft.OpenApi paketi için 2.0.0 sürümünden 1.6.14 sürümüne düşürme algılandı. Farklı bir sürüm seçmek için doğrudan projeden pakete başvurun.  [C:\Users\ibrahim\Desktop\asp.net\ProductsAPI\ProductsAPI.sln]
+C:\Users\ibrahim\Desktop\asp.net\ProductsAPI\ProductsAPI.csproj : error NU1605:  ProductsAPI -> Microsoft.AspNetCore.OpenApi 10.0.1 -> Microsoft.OpenApi (>= 2.0.0)  [C:\Users\ibrahim\Desktop\asp.net\ProductsAPI\ProductsAPI.sln]
+C:\Users\ibrahim\Desktop\asp.net\ProductsAPI\ProductsAPI.csproj : error NU1605:  ProductsAPI -> Microsoft.OpenApi (>= 1.6.14) [C:\Users\ibrahim\Desktop\asp.net\ProductsAPI\ProductsAPI.sln]
+  C:\Users\ibrahim\Desktop\asp.net\ProductsAPI\ProductsAPI.csproj geri yüklenemedi (290 ms içinde).
+
+Oluşturma BAŞARISIZ OLDU.
+
+C:\Users\ibrahim\Desktop\asp.net\ProductsAPI\ProductsAPI.csproj : error NU1605: Hata Olarak Uyarı: Microsoft.OpenApi paketi için 2.0.0 sürümünden 1.6.14 sürümüne düşürme algılandı. Farklı bir sürüm seçmek için doğrudan projeden pakete başvurun.  [C:\Users\ibrahim\Desktop\asp.net\ProductsAPI\ProductsAPI.sln]
+C:\Users\ibrahim\Desktop\asp.net\ProductsAPI\ProductsAPI.csproj : error NU1605:  ProductsAPI -> Microsoft.AspNetCore.OpenApi 10.0.1 -> Microsoft.OpenApi (>= 2.0.0)  [C:\Users\ibrahim\Desktop\asp.net\ProductsAPI\ProductsAPI.sln]
+C:\Users\ibrahim\Desktop\asp.net\ProductsAPI\ProductsAPI.csproj : error NU1605:  ProductsAPI -> Microsoft.OpenApi (>= 1.6.14) [C:\Users\ibrahim\Desktop\asp.net\ProductsAPI\ProductsAPI.sln]
+    0 Uyarı
+    1 Hata
+
+Geçen Süre 00:00:00.80

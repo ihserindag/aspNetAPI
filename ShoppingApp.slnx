@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="aspClientApp/aspClientApp.csproj" />
+  <Project Path="ProductsAPI/ProductsAPI.csproj" />
+</Solution>
